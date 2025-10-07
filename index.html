@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>やきとり酒場 - 公式サイト</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #2D3748;
+            color: #F7FAFC;
+            font-family: 'Noto Sans JP', sans-serif;
+        }
+        h1, h2, h3, nav a {
+            font-family: 'Noto Serif JP', serif;
+        }
+        .hero-bg {
+            height: 60vh;
+            background-size: cover;
+            background-position: center;
+        }
+        .section-title {
+            color: #F7FAFC;
+            font-size: 2.5rem;
+            border-bottom: 2px solid #E53E3E;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+        .spinner {
+            border: 4px solid rgba(247, 250, 252, 0.3);
+            border-radius: 50%;
+            border-top: 4px solid #E53E3E;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .image-container {
+            position: relative;
+            width: 100%;
+            background-color: rgba(0,0,0,0.2);
+            min-height: 250px; /* ローディング中の高さを確保 */
+            border-radius: 0.5rem;
+            overflow: hidden;
+        }
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: none; /* 初期状態では非表示 */
+        }
+    </style>
+</head>
+<body class="bg-gray-800 text-gray-100">
+
+    <header class="bg-gray-900 bg-opacity-80 p-4 fixed w-full top-0 z-10 backdrop-blur-sm">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold">やきとり酒場</h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#concept" class="hover:text-red-500 transition">コンセプト</a>
+                <a href="#menu" class="hover:text-red-500 transition">お品書き</a>
+                <a href="#gallery" class="hover:text-red-500 transition">店内</a>
+                <a href="#faq" class="hover:text-red-500 transition">よくある質問</a>
+                <a href="#info" class="hover:text-red-500 transition">店舗情報</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-bg flex items-center justify-center text-center image-container">
+            <div class="spinner"></div>
+            <img class="ai-image" data-prompt="A cinematic, atmospheric shot of a high-end yakitori izakaya at night. The warm light spills from the traditional wooden entrance, inviting customers in. Focus on the beautifully crafted noren curtain. --ar 16:9 --style raw">
+            <div class="absolute bg-black bg-opacity-50 p-8 rounded-lg">
+                <h2 class="text-4xl md:text-6xl font-bold text-white shadow-lg">今宵、最高の焼き鳥と一献を。</h2>
+            </div>
+        </section>
+
+        <section id="concept" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title mb-12 text-center">一串入魂、一献風雅</h2>
+                <div class="md:flex items-center gap-12">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                        <div class="image-container aspect-w-4 aspect-h-3">
+                            <div class="spinner"></div>
+                            <img class="ai-image" data-prompt="A master yakitori chef with a serious expression, carefully grilling skewers over glowing charcoal. The focus is on his hands and the glistening yakitori. The background is dark and intimate. a dynamic and artistic shot --ar 4:3 --style raw">
+                        </div>
+                    </div>
+                    <div class="md:w-1/2">
+                        <p class="mb-4">熟練の職人が一串一串に魂を込め、丁寧に焼き上げる本格やきとり。</p>
+                        <p class="mb-4">その日の最高の部位を、お客様一人ひとりの好みに合わせて提供します。</p>
+                        <p>厳選された日本酒や焼酎と共に、あなただけの一本と一杯が見つかる、大人のための隠れ家です。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="menu" class="py-20 bg-gray-900">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="section-title mb-12">おすすめのお品書き</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+                        <div class="image-container aspect-w-3 aspect-h-2">
+                             <div class="spinner"></div>
+                             <img class="ai-image" data-prompt="Exquisite plate of rare yakitori liver, glistening with sauce and topped with fresh green onions. Served on a beautiful ceramic dish. Macro shot, shallow depth of field, minimalist Japanese aesthetic. --ar 3:2 --style raw">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">極みレバー</h3>
+                            <p class="text-gray-300">朝締めの新鮮な鶏レバーを絶妙な火入れでトロリと仕上げた逸品。濃厚な旨味とごま油の香りが口いっぱいに広がります。</p>
+                        </div>
+                    </div>
+                    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+                        <div class="image-container aspect-w-3 aspect-h-2">
+                            <div class="spinner"></div>
+                            <img class="ai-image" data-prompt="An assortment of five different types of yakitori skewers arranged elegantly on a long, rectangular plate. Each skewer is perfectly grilled with its own unique topping. a vibrant and appetizing shot --ar 3:2 --style raw">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">おまかせ五種盛り</h3>
+                            <p class="text-gray-300">その日最も美味しい部位を職人が厳選。塩とタレ、それぞれの個性を最大限に引き出した五串をご堪能ください。</p>
+                        </div>
+                    </div>
+                    <div class="bg-gray-800 rounded-lg overflow-hidden shadow-lg">
+                        <div class="image-container aspect-w-3 aspect-h-2">
+                            <div class="spinner"></div>
+                            <img class="ai-image" data-prompt="A traditional Japanese kamameshi pot filled with seasoned ground chicken and rice, with a bright golden egg yolk in the center. Steam is gently rising from the pot. a cozy and warm atmosphere --ar 3:2 --style raw">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">鶏そぼろと卵黄の釜飯</h3>
+                            <p class="text-gray-300">じっくり煮込んだ鶏そぼろの旨味と濃厚な卵黄が絡み合う〆の一品。お出汁をかけて味の変化も楽しめます。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="py-20">
+             <div class="container mx-auto px-6 text-center">
+                <h2 class="section-title mb-12">店の雰囲気</h2>
+                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="image-container aspect-w-1 aspect-h-1">
+                        <div class="spinner"></div>
+                        <img class="ai-image" data-prompt="Close-up shot of a chef's hands skillfully grilling yakitori over hot charcoal. The lighting is dramatic, highlighting the precision and care of the work. --ar 1:1 --style raw">
+                    </div>
+                    <div class="image-container aspect-w-1 aspect-h-1">
+                        <div class="spinner"></div>
+                        <img class="ai-image" data-prompt="The interior of a sophisticated and modern Japanese izakaya. A beautifully crafted wooden counter with comfortable seating under warm, ambient lighting. The atmosphere is calm and inviting. --ar 1:1 --style raw">
+                    </div>
+                    <div class="image-container aspect-w-1 aspect-h-1">
+                        <div class="spinner"></div>
+                        <img class="ai-image" data-prompt="A collection of artistic sake bottles lined up on a shelf against a dark background. The labels are varied and elegant, suggesting a high-quality selection. soft lighting. --ar 1:1 --style raw">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="py-20 bg-gray-900">
+            <div class="container mx-auto px-6 max-w-3xl">
+                <h2 class="section-title mb-12 text-center">よくある質問</h2>
+                <div class="space-y-4">
+                    <div>
+                        <h3 class="text-lg font-bold text-red-400">Q. 予約は必要ですか？</h3>
+                        <p class="mt-2 text-gray-300">A. 週末は特に混み合いますので、事前のご予約をおすすめしております。ウェブサイトまたはお電話にて承ります。</p>
+                    </div>
+                    <hr class="border-gray-700">
+                    <div>
+                        <h3 class="text-lg font-bold text-red-400">Q. コース料理はありますか？</h3>
+                        <p class="mt-2 text-gray-300">A. はい、ご予算やシーンに合わせたコース料理もご用意しております。飲み放題プランもございますので、お気軽にお問い合わせください。</p>
+                    </div>
+                    <hr class="border-gray-700">
+                    <div>
+                        <h3 class="text-lg font-bold text-red-400">Q. 貸切は可能ですか？</h3>
+                        <p class="mt-2 text-gray-300">A. はい、15名様以上で貸切も承っております。会社の宴会や親しい方々とのお集まりにぜひご利用ください。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="info" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="section-title mb-12 text-center">店舗情報</h2>
+                <div class="md:flex gap-8">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                        <p class="mb-2"><strong>住所:</strong> 東京都新宿区神楽坂1-2-3</p>
+                        <p class="mb-2"><strong>営業時間:</strong> 17:00 - 23:00 (L.O. 22:30)</p>
+                        <p class="mb-2"><strong>定休日:</strong> 日曜日</p>
+                        <p class="mb-2"><strong>電話番号:</strong> 03-1234-5678</p>
+                        <p class="mb-2"><strong>アクセス:</strong> JR飯田橋駅から徒歩5分</p>
+                    </div>
+                    <div class="md:w-1/2">
+                        <iframe
+                            width="100%"
+                            height="350"
+                            style="border:0"
+                            loading="lazy"
+                            allowfullscreen
+                            referrerpolicy="no-referrer-when-downgrade"
+                            src="https://www.google.com/maps/embed/v1/place?key=API_KEY&q=Shinjuku+Gyoen+National+Garden,Tokyo+Japan">
+                            </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 py-6 text-center">
+        <p class="text-gray-400">&copy; <span id="current-year"></span> やきとり酒場</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 年を自動更新
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // 画像を逐次生成
+            const imageElements = document.querySelectorAll('.ai-image');
+
+            const loadImage = async (imgElement) => {
+                const prompt = imgElement.dataset.prompt;
+                const encodedPrompt = encodeURIComponent(prompt);
+                const imageUrl = `https://image.pollinations.ai/prompt/${encodedPrompt}`;
+                
+                const container = imgElement.parentElement;
+                const spinner = container.querySelector('.spinner');
+
+                try {
+                    const response = await fetch(imageUrl);
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+                    const blob = await response.blob();
+                    const objectURL = URL.createObjectURL(blob);
+                    
+                    if (imgElement.tagName.toLowerCase() === 'img') {
+                         imgElement.src = objectURL;
+                         imgElement.style.display = 'block';
+                         // ヒーローセクションの背景画像として設定
+                         if (imgElement.parentElement.id === 'hero') {
+                             imgElement.parentElement.style.backgroundImage = `url(${objectURL})`;
+                             imgElement.style.display = 'none'; // imgタグ自体は表示しない
+                         }
+                    }
+
+                } catch (error) {
+                    console.error('Image loading failed:', error);
+                    // エラー時に代替表示などをここに記述
+                } finally {
+                    if(spinner) spinner.style.display = 'none';
+                }
+            };
+            
+            const processImagesSequentially = async () => {
+                for (const img of imageElements) {
+                    await loadImage(img);
+                }
+            };
+
+            processImagesSequentially();
+        });
+    </script>
+</body>
+</html>
